@@ -1,0 +1,71 @@
+{
+    "algorithm": "Random Forest Regressor",
+    "dataset": "Medical Cost Personal Dataset",
+    "total_data": 1338,
+    "training_data": 1070,
+    "testing_data": 268,
+    "features": [
+        "age",
+        "sex",
+        "bmi",
+        "children",
+        "smoker",
+        "region"
+    ],
+    "target": "charges",
+    "MAE": 2529.009113749701,
+    "MSE": 21246970.66834543,
+    "RMSE": 4609.443639784028,
+    "R2": 0.8631423879333192,
+    "feature_importances": [
+        {
+            "feature": "categorical__smoker_no",
+            "importance": 0.4251918873965673
+        },
+        {
+            "feature": "numerical__bmi",
+            "importance": 0.21056189953749868
+        },
+        {
+            "feature": "categorical__smoker_yes",
+            "importance": 0.18483336742356604
+        },
+        {
+            "feature": "numerical__age",
+            "importance": 0.13420037799172674
+        },
+        {
+            "feature": "numerical__children",
+            "importance": 0.019557553109560453
+        },
+        {
+            "feature": "categorical__region_northeast",
+            "importance": 0.005552485049108735
+        },
+        {
+            "feature": "categorical__region_northwest",
+            "importance": 0.004614528459787803
+        },
+        {
+            "feature": "categorical__sex_male",
+            "importance": 0.0040904623801707
+        },
+        {
+            "feature": "categorical__region_southeast",
+            "importance": 0.004061496711403441
+        },
+        {
+            "feature": "categorical__sex_female",
+            "importance": 0.004010776361311324
+        },
+        {
+            "feature": "categorical__region_southwest",
+            "importance": 0.00332516557929869
+        }
+    ],
+    "python_library_versions": {
+        "pandas": "2.2.3",
+        "scikit-learn": "1.6.1",
+        "joblib": "1.4.2"
+    }
+}
